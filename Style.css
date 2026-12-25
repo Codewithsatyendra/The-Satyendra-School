@@ -1,0 +1,209 @@
+
+/* =================================
+   THE SATYENDRA SCHOOL
+   Main CSS Stylesheet
+================================= */
+
+/* 1. Global Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* 2. Navigation Bar */
+
+header {
+    background-color: #101c35;
+    color: white;
+    padding: 20px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #f5b942;
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f5b942;
+}
+
+/* 3. Hero Section */
+
+.hero {
+    min-height: 450px;
+    background: linear-gradient(
+        135deg,
+        #101c35,
+        #244b75
+    );
+
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+/* 4. Button Design */
+
+.btn {
+    display: inline-block;
+    background-color: #f5b942;
+    color: #101c35;
+
+    padding: 12px 28px;
+    border-radius: 6px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+/* 5. About Section */
+
+.about {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 32px;
+    color: #101c35;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 17px;
+    color: #555;
+}
+
+/* 6. Learning Section */
+
+.courses {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.courses h2 {
+    font-size: 32px;
+    color: #101c35;
+}
+
+/* Course Cards */
+
+.course-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+
+    margin-top: 35px;
+}
+
+.course-card {
+    background-color: white;
+    width: 250px;
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.course-card h3 {
+    color: #244b75;
+    margin-bottom: 15px;
+}
+
+/* 7. Footer */
+
+footer {
+    background-color: #101c35;
+    color: white;
+    text-align: center;
+
+    padding: 30px;
+    margin-top: 40px;
+}
+
+footer h3 {
+    color: #f5b942;
+    margin-bottom: 10px;
+}
+
+/* 8. Responsive Design */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .course-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .course-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
